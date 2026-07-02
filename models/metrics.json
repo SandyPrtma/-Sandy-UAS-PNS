@@ -1,0 +1,112 @@
+{
+  "rmse": 325.21222353611864,
+  "r2": 0.791775020243785,
+  "mape": 18.144234794219145,
+  "numeric": [
+    "Inches",
+    "Ram_GB",
+    "Weight_kg",
+    "Cpu_GHz",
+    "Storage_GB",
+    "PPI"
+  ],
+  "binary": [
+    "Has_SSD",
+    "Touchscreen",
+    "IPS"
+  ],
+  "categorical": [
+    "Company",
+    "TypeName",
+    "Cpu_Brand",
+    "Gpu_Brand",
+    "OpSys"
+  ],
+  "target_min": 174.0,
+  "target_max": 6099.0,
+  "feature_ranges": {
+    "Inches": {
+      "min": 10.1,
+      "max": 18.4,
+      "mean": 15.017191097467379
+    },
+    "Ram_GB": {
+      "min": 2.0,
+      "max": 64.0,
+      "mean": 8.382194934765925
+    },
+    "Weight_kg": {
+      "min": 0.69,
+      "max": 4.7,
+      "mean": 2.0387336914811973
+    },
+    "Cpu_GHz": {
+      "min": 0.9,
+      "max": 3.6,
+      "mean": 2.2987720644666156
+    },
+    "Storage_GB": {
+      "min": 8.0,
+      "max": 2560.0,
+      "mean": 620.0951650038373
+    },
+    "PPI": {
+      "min": 90.58340172449304,
+      "max": 352.4651472131677,
+      "mean": 146.63598663164223
+    }
+  },
+  "category_options": {
+    "Company": [
+      "Acer",
+      "Apple",
+      "Asus",
+      "Chuwi",
+      "Dell",
+      "Fujitsu",
+      "Google",
+      "HP",
+      "Huawei",
+      "LG",
+      "Lenovo",
+      "MSI",
+      "Mediacom",
+      "Microsoft",
+      "Razer",
+      "Samsung",
+      "Toshiba",
+      "Vero",
+      "Xiaomi"
+    ],
+    "TypeName": [
+      "2 in 1 Convertible",
+      "Gaming",
+      "Netbook",
+      "Notebook",
+      "Ultrabook",
+      "Workstation"
+    ],
+    "Cpu_Brand": [
+      "AMD",
+      "Intel",
+      "Other"
+    ],
+    "Gpu_Brand": [
+      "AMD",
+      "Intel",
+      "Nvidia",
+      "Other"
+    ],
+    "OpSys": [
+      "Android",
+      "Chrome OS",
+      "Linux",
+      "Mac OS X",
+      "No OS",
+      "Windows 10",
+      "Windows 10 S",
+      "Windows 7",
+      "macOS"
+    ]
+  }
+}

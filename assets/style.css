@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap');
+
+html, body, [class*="css"] { font-family: 'Inter', sans-serif; }
+
+.hero-banner {
+    background: linear-gradient(120deg, #4338ca 0%, #6366f1 45%, #8b5cf6 100%);
+    padding: 2.2rem 2.4rem;
+    border-radius: 20px;
+    margin-bottom: 1.6rem;
+    box-shadow: 0 10px 30px rgba(99,102,241,0.25);
+}
+.hero-banner h1 {
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    font-size: 2.1rem;
+    font-weight: 800;
+    margin: 0 0 0.3rem 0;
+}
+.hero-banner p {
+    color: #e0e7ff;
+    font-size: 1.02rem;
+    margin: 0;
+}
+
+.metric-card {
+    background: white;
+    border-radius: 16px;
+    padding: 1.3rem 1.4rem;
+    box-shadow: 0 4px 18px rgba(30,41,59,0.08);
+    border: 1px solid #eef0fb;
+    height: 100%;
+}
+.metric-card .label {
+    font-size: 0.82rem;
+    color: #6b7280;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+.metric-card .value {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.65rem;
+    font-weight: 800;
+    color: #1e1b4b;
+    margin-top: 0.15rem;
+}
+.metric-card .sub { color: #9ca3af; font-size: 0.8rem; margin-top: 0.1rem; }
+.metric-card.accent { background: linear-gradient(135deg, #ede9fe, #ddd6fe); border: none; }
+.metric-card.accent .value { color: #4c1d95; }
+
+.section-title {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 1.25rem;
+    color: #1e1b4b;
+    margin: 1.6rem 0 0.7rem 0;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.insight-box {
+    background: linear-gradient(135deg, #eff6ff, #eef2ff);
+    border-left: 4px solid #6366f1;
+    border-radius: 10px;
+    padding: 0.9rem 1.1rem;
+    font-size: 0.94rem;
+    color: #312e81;
+}
+.recommend-box {
+    background: linear-gradient(135deg, #ecfdf5, #d1fae5);
+    border-left: 4px solid #10b981;
+    border-radius: 10px;
+    padding: 1rem 1.2rem;
+    font-size: 1rem;
+    color: #065f46;
+    font-weight: 500;
+}
+.ethics-box {
+    background: #f9fafb;
+    border-radius: 10px;
+    padding: 0.9rem 1.1rem;
+    font-size: 0.85rem;
+    color: #6b7280;
+    border: 1px dashed #d1d5db;
+}
+section[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #1e1b4b 0%, #312e81 100%);
+}
+section[data-testid="stSidebar"] * { color: #e0e7ff !important; }
+section[data-testid="stSidebar"] .stSlider label, section[data-testid="stSidebar"] .stSelectbox label {
+    color: #c7d2fe !important; font-weight: 600;
+}
