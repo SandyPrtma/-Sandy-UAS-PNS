@@ -91,3 +91,10 @@ section[data-testid="stSidebar"] * { color: #e0e7ff !important; }
 section[data-testid="stSidebar"] .stSlider label, section[data-testid="stSidebar"] .stSelectbox label {
     color: #c7d2fe !important; font-weight: 600;
 }
+
+section[data-testid="stSidebar"] [data-baseweb="select"] * {
+    color: #1e1b4b !important;
+}
+section[data-testid="stSidebar"] [data-baseweb="select"] svg {
+    fill: #1e1b4b !important;
+}
